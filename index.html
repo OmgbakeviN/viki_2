@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfert Flash - Victor Boniface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f5f5f5;
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .newsletter-paper {
+            background: repeating-linear-gradient(
+                #f5f5f5,
+                #f5f5f5 31px,
+                #ddd 31px,
+                #ddd 32px
+            );
+            background-size: 100% 32px;
+            line-height: 32px;
+        }
+        
+        .hero-reflection {
+            -webkit-box-reflect: below 0px linear-gradient(to bottom, rgba(0,0,0,0.0), rgba(0,0,0,0.2));
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- 3D Background Element -->
+    <div id="3d-bg" class="fixed top-0 left-0 w-full h-full -z-10 opacity-10"></div>
+    
+    <!-- Main Container -->
+    <div class="max-w-2xl mx-auto bg-white shadow-2xl overflow-hidden">
+        <!-- Header -->
+        <header class="bg-[#352323] text-[#c47623] p-4 border-b-4 border-[#c47623]">
+            <div class="flex justify-between items-center">
+                <h1 class="title-font text-2xl md:text-3xl font-bold">FOOTBALL DAILY</h1>
+                <div class="text-sm">
+                    <p>Édition du <span id="current-date"></span></p>
+                    <p>Transfert Flash</p>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Hero Section -->
+        <section class="relative">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                 alt="Victor Boniface en action" 
+                 class="w-full h-64 md:h-96 object-cover hero-reflection">
+            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#352323] to-transparent p-4">
+                <h2 class="title-font text-2xl md:text-4xl font-bold text-[#c47623]">EXCLUSIF: Le Real Madrid sur Boniface ?</h2>
+                <p class="text-white text-sm md:text-base">Rumeurs d'un transfert à 85M€</p>
+            </div>
+        </section>
+        
+        <!-- Newspaper Content -->
+        <main class="p-6 newsletter-paper">
+            <div class="mb-6 flex items-center">
+                <span class="bg-[#c47623] text-white px-3 py-1 text-sm font-bold mr-3">TRANSFERTS</span>
+                <span class="text-gray-500 text-sm">Dernière mise à jour: <span id="update-time"></span></span>
+            </div>
+            
+            <h3 class="title-font text-xl md:text-2xl font-bold text-[#352323] mb-4">Boniface dans le viseur du Real Madrid</h3>
+            
+            <p class="mb-4 text-justify">À ce jour, Victor Boniface n'a pas signé au Real Madrid pour 85 millions d'euros. Cependant, des rumeurs circulent concernant un intérêt du club madrilène pour l'attaquant nigérian.</p>
+            
+            <div class="bg-[#352323] bg-opacity-10 border-l-4 border-[#c47623] p-4 my-6">
+                <p class="italic text-[#352323]">"Xabi Alonso aurait identifié Boniface comme une cible prioritaire pour renforcer l'attaque des Merengue."</p>
+            </div>
+            
+            <p class="mb-4 text-justify">Selon des informations rapportées par <span class="font-bold">Telemadrid</span> et <span class="font-bold">Fichajes</span>, Xabi Alonso, actuel entraîneur du Bayer Leverkusen et pressenti pour succéder à Carlo Ancelotti au Real Madrid, aurait identifié Boniface comme une cible prioritaire pour renforcer l'attaque des Merengue. Alonso envisagerait également d'autres options, telles que Patrik Schick et Viktor Gyökeres, pour dynamiser le secteur offensif du club espagnol.</p>
+            
+            <div class="my-8 p-4 bg-[#352323] text-white rounded-lg">
+                <h4 class="title-font text-lg md:text-xl font-bold text-[#c47623] mb-2">À savoir</h4>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>Victor Boniface a marqué 14 buts la saison dernière</li>
+                    <li>Contrat actuel jusqu'en 2028 avec Leverkusen</li>
+                    <li>Xabi Alonso connaît bien le joueur</li>
+                </ul>
+            </div>
+            
+            <p class="mb-4 text-justify">Malgré ces spéculations, aucun accord officiel n'a été conclu entre le Real Madrid et le Bayer Leverkusen concernant un transfert de Victor Boniface. Le montant de 85 millions d'euros mentionné n'a pas été confirmé par des sources fiables.</p>
+            
+            <p class="text-justify font-medium">Il est donc conseillé de rester attentif aux annonces officielles des clubs concernés pour obtenir des informations précises sur l'avenir de Victor Boniface.</p>
+            
+            <div class="mt-8 pt-4 border-t-2 border-[#c47623]">
+                <p class="text-sm text-gray-600">[1] Sources: Telemadrid, Fichajes.net</p>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="bg-[#352323] text-white p-4 text-center text-sm">
+            <p>Made by NGO NGIMBUS Israela Victoria</p>
+            <p class="mt-1 text-[#c47623]">© 2023 Football Daily - Tous droits réservés</p>
+        </footer>
+    </div>
+
+    <script>
+        // Set current date
+        const now = new Date();
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('current-date').textContent = now.toLocaleDateString('fr-FR', options);
+        document.getElementById('update-time').textContent = now.toLocaleTimeString('fr-FR', {hour: '2-digit', minute:'2-digit'});
+        
+        // Simple 3D background with Three.js
+        if (window.innerWidth > 768) {
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            document.getElementById('3d-bg').appendChild(renderer.domElement);
+
+            // Create a football
+            const geometry = new THREE.SphereGeometry(5, 32, 32);
+            const material = new THREE.MeshBasicMaterial({ 
+                color: 0xc47623,
+                wireframe: true
+            });
+            const sphere = new THREE.Mesh(geometry, material);
+            scene.add(sphere);
+
+            camera.position.z = 8;
+
+            // Animation
+            function animate() {
+                requestAnimationFrame(animate);
+                sphere.rotation.x += 0.005;
+                sphere.rotation.y += 0.01;
+                renderer.render(scene, camera);
+            }
+            animate();
+            
+            // Handle resize
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+        }
+    </script>
+</body>
+</html>
